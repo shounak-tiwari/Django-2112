@@ -1,0 +1,14 @@
+<html>
+    <head>
+        <title>first submission</title>
+    </head>
+    <body>
+        <h1>Hello Customer wellcome in registraion page</h1>
+        <form method ="post">
+            {% csrf_token %}
+            <input type="text" name="name" placeholder ="Enter name  : "> 
+            <input type="email" name="email" placeholder = "Enter email : ">
+            <input type="submit" value="Register">
+        </form>
+    </body>
+</html>
